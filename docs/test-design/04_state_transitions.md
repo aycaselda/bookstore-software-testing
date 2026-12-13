@@ -42,7 +42,7 @@ must be checked after the exception: R-O4 requires that they do not change.
 | --- | --- | --- | --- | --- |
 | SEQ-1 | place -> ship -> cancel | SHIPPED (cancel raises `ValueError`) | 3 | R-O3, R-O4 |
 | SEQ-2 | place -> cancel -> cancel | CANCELLED (second cancel raises `ValueError`) | 5 | R-O3 |
-| SEQ-3 | place O1 (2) -> place O2 (3) -> cancel O1 | O1 CANCELLED, O2 PLACED | 2 | R-O2, R-O3 |
+| SEQ-3 | place O1 (2) -> place O2 (1) -> cancel O1 | O1 CANCELLED, O2 PLACED | 4 | R-O2, R-O3 |
 
 SEQ-3 checks that cancelling one order restores only its own quantity and
 does not affect another order.
