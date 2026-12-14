@@ -14,7 +14,7 @@ design rows it implements and the requirements it checks.
 | R-O1 | 12 |
 | R-O2 | 5 |
 | R-O3 | 3 |
-| R-O4 | 6 |
+| R-O4 | 10 |
 
 ## Test -> design rows and requirements
 
@@ -43,6 +43,10 @@ design rows it implements and the requirements it checks.
 | `tests/test_orders.py::test_unknown_order_id_raises_key_error[ST-7 R-O4]` | EP-K2, ST-7, TC-O8 | R-O4 |
 | `tests/test_orders.py::test_unknown_order_id_raises_key_error[ST-8 R-O4]` | EP-K2, ST-8, TC-O8 | R-O4 |
 | `tests/test_orders.py::test_cancel_restores_only_its_own_quantity` | SEQ-3 | R-O2, R-O3 |
+| `tests/test_orders.py::test_invalid_transition_reports_transition_error[ST-3 msg]` | ST-3 | R-O4 |
+| `tests/test_orders.py::test_invalid_transition_reports_transition_error[ST-4 msg]` | ST-4 | R-O4 |
+| `tests/test_orders.py::test_invalid_transition_reports_transition_error[ST-5 msg]` | ST-5 | R-O4 |
+| `tests/test_orders.py::test_invalid_transition_reports_transition_error[ST-6 msg]` | ST-6 | R-O4 |
 | `tests/test_pricing.py::test_discount_rate_rejects_negative_subtotal[BVA-S1 R-P1]` | BVA-S1 | R-P1 |
 | `tests/test_pricing.py::test_discount_rate_rejects_negative_subtotal[EP-S1 R-P1]` | EP-S1 | R-P1 |
 | `tests/test_pricing.py::test_shipping_fee_rejects_negative_subtotal[BVA-H1 R-P1]` | BVA-H1 | R-P1 |
