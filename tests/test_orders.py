@@ -164,3 +164,19 @@ def test_cancel_restores_only_its_own_quantity(shop):
     assert shop.stock['A'] == 4
     assert shop.orders['O1']['status'] == 'CANCELLED'
     assert shop.orders['O2']['status'] == 'PLACED'
+
+
+# ---------------------------------------------------------------- added after mutation round 1
+@pytest.mark.parametrize(
+    "first, second",
+    [('ship', 'ship'), ('ship', 'cancel'), ('cancel', 'ship'), ('cancel', 'cancel')],
+    ids=["ST-3 msg", "ST-4 msg", "ST-5 msg", "ST-6 msg"],
+)
+def test_invalid_transition_reports_transition_error(shop_with_order, first, second):
+    """R-O4 (diagnostics). Added for surviving mutant M15: the existing tests
+    only checked the exception type, so a changed message went unnoticed. The
+    message distinguishes a rejected transition from the order-validation
+    errors raised by place()."""
+    getattr(shop_with_order, first)('O1')
+    with pytest.raises(ValueError, match="invalid transition"):
+        getattr(shop_with_order, second)('O1')
