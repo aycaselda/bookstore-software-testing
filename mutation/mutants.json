@@ -1,0 +1,17 @@
+[
+  {"id": "M1",  "file": "bookstore/pricing.py", "line": 2,  "operator": "relational", "original": "if subtotal < 0:", "mutant": "if subtotal <= 0:"},
+  {"id": "M2",  "file": "bookstore/pricing.py", "line": 4,  "operator": "relational", "original": "subtotal >= 10000", "mutant": "subtotal > 10000"},
+  {"id": "M3",  "file": "bookstore/pricing.py", "line": 4,  "operator": "Boolean", "original": "if premium and subtotal", "mutant": "if premium or subtotal"},
+  {"id": "M4",  "file": "bookstore/pricing.py", "line": 5,  "operator": "constant", "original": "return 15", "mutant": "return 10"},
+  {"id": "M5",  "file": "bookstore/pricing.py", "line": 8,  "operator": "Boolean", "original": "if coupon:", "mutant": "if not coupon:"},
+  {"id": "M6",  "file": "bookstore/pricing.py", "line": 16, "operator": "relational", "original": "if subtotal >= 15000:", "mutant": "if subtotal > 15000:"},
+  {"id": "M7",  "file": "bookstore/pricing.py", "line": 21, "operator": "constant", "original": "return 1500", "mutant": "return 1000"},
+  {"id": "M8",  "file": "bookstore/pricing.py", "line": 26, "operator": "arithmetic", "original": "// 100", "mutant": "/ 100"},
+  {"id": "M9",  "file": "bookstore/pricing.py", "line": 27, "operator": "arithmetic", "original": "return subtotal - discount", "mutant": "return subtotal + discount"},
+  {"id": "M10", "file": "bookstore/orders.py",  "line": 12, "operator": "relational", "original": "quantity <= 0", "mutant": "quantity < 0"},
+  {"id": "M11", "file": "bookstore/orders.py",  "line": 14, "operator": "relational", "original": "if quantity > self.stock[sku]:", "mutant": "if quantity >= self.stock[sku]:"},
+  {"id": "M12", "file": "bookstore/orders.py",  "line": 17, "operator": "arithmetic", "original": "self.stock[sku] -= quantity", "mutant": "self.stock[sku] += quantity"},
+  {"id": "M13", "file": "bookstore/orders.py",  "line": 30, "operator": "relational", "original": "if order['status'] != 'PLACED':", "mutant": "if order['status'] == 'CANCELLED':"},
+  {"id": "M14", "file": "bookstore/orders.py",  "line": 32, "operator": "arithmetic", "original": "self.stock[order['sku']] += order['quantity']", "mutant": "self.stock[order['sku']] -= order['quantity']"},
+  {"id": "M15", "file": "bookstore/orders.py",  "line": 31, "operator": "constant", "original": "raise ValueError('invalid transition')", "mutant": "raise ValueError('bad transition')"}
+]

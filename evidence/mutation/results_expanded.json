@@ -1,0 +1,246 @@
+[
+  {
+    "id": "M1",
+    "file": "bookstore/pricing.py",
+    "line": 2,
+    "operator": "relational",
+    "original": "if subtotal < 0:",
+    "mutant": "if subtotal <= 0:",
+    "outcome": "killed",
+    "killing_tests": [
+      "tests/test_pricing.py::test_zero_subtotal_is_valid",
+      "tests/test_pricing.py::test_discount_boundaries[BVA-S2 R-P2]"
+    ]
+  },
+  {
+    "id": "M2",
+    "file": "bookstore/pricing.py",
+    "line": 4,
+    "operator": "relational",
+    "original": "subtotal >= 10000",
+    "mutant": "subtotal > 10000",
+    "outcome": "killed",
+    "killing_tests": [
+      "tests/test_orders.py::test_order_total_uses_pricing_rules",
+      "tests/test_pricing.py::test_discount_boundaries[BVA-S4 R-P2]",
+      "tests/test_pricing.py::test_order_total[BVA-T3 R-P4]"
+    ]
+  },
+  {
+    "id": "M3",
+    "file": "bookstore/pricing.py",
+    "line": 4,
+    "operator": "Boolean",
+    "original": "if premium and subtotal",
+    "mutant": "if premium or subtotal",
+    "outcome": "killed",
+    "killing_tests": [
+      "tests/test_pricing.py::test_zero_subtotal_is_valid",
+      "tests/test_pricing.py::test_discount_decision_table[DT-D3 R-P2]",
+      "tests/test_pricing.py::test_discount_decision_table[DT-D4 R-P2]",
+      "tests/test_pricing.py::test_discount_decision_table[DT-D5 R-P2]",
+      "tests/test_pricing.py::test_discount_decision_table[DT-D6 R-P2]",
+      "tests/test_pricing.py::test_discount_boundaries[BVA-S2 R-P2]",
+      "tests/test_pricing.py::test_discount_boundaries[BVA-S3 R-P2]",
+      "tests/test_pricing.py::test_discount_boundaries[BVA-S6 R-P2]",
+      "tests/test_pricing.py::test_order_total[TC-P3 R-P4]",
+      "tests/test_pricing.py::test_order_total[TC-P5 R-P4]",
+      "tests/test_pricing.py::test_order_total[TC-P7 R-P4]",
+      "tests/test_pricing.py::test_order_total[BVA-T2 R-P4]"
+    ]
+  },
+  {
+    "id": "M4",
+    "file": "bookstore/pricing.py",
+    "line": 5,
+    "operator": "constant",
+    "original": "return 15",
+    "mutant": "return 10",
+    "outcome": "killed",
+    "killing_tests": [
+      "tests/test_orders.py::test_order_total_uses_pricing_rules",
+      "tests/test_pricing.py::test_discount_decision_table[DT-D1 R-P2]",
+      "tests/test_pricing.py::test_discount_decision_table[DT-D2 R-P2]",
+      "tests/test_pricing.py::test_discount_boundaries[BVA-S4 R-P2]",
+      "tests/test_pricing.py::test_order_total[TC-P4 R-P4]",
+      "tests/test_pricing.py::test_order_total[TC-P6 R-P4]",
+      "tests/test_pricing.py::test_order_total[BVA-T3 R-P4]",
+      "tests/test_pricing.py::test_order_total[BVA-T4 R-P4]",
+      "tests/test_pricing.py::test_order_total[BVA-T5 R-P4]",
+      "tests/test_pricing.py::test_shipping_uses_original_subtotal"
+    ]
+  },
+  {
+    "id": "M5",
+    "file": "bookstore/pricing.py",
+    "line": 8,
+    "operator": "Boolean",
+    "original": "if coupon:",
+    "mutant": "if not coupon:",
+    "outcome": "killed",
+    "killing_tests": [
+      "tests/test_orders.py::test_valid_order_is_stored",
+      "tests/test_orders.py::test_valid_order_boundaries[BVA-Q2 R-O1]",
+      "tests/test_orders.py::test_valid_order_boundaries[BVA-Q3 R-O1]",
+      "tests/test_pricing.py::test_discount_decision_table[DT-D3 R-P2]",
+      "tests/test_pricing.py::test_discount_decision_table[DT-D4 R-P2]",
+      "tests/test_pricing.py::test_discount_decision_table[DT-D7 R-P2]",
+      "tests/test_pricing.py::test_discount_decision_table[DT-D8 R-P2]",
+      "tests/test_pricing.py::test_discount_boundaries[BVA-S5 R-P2]",
+      "tests/test_pricing.py::test_discount_boundaries[BVA-S6 R-P2]",
+      "tests/test_pricing.py::test_order_total[TC-P1 R-P4]",
+      "tests/test_pricing.py::test_order_total[TC-P2 R-P4]",
+      "tests/test_pricing.py::test_order_total[TC-P5 R-P4]",
+      "tests/test_pricing.py::test_order_total[TC-P7 R-P4]",
+      "tests/test_pricing.py::test_order_total[TC-P8 R-P4]",
+      "tests/test_pricing.py::test_discount_is_rounded_down"
+    ]
+  },
+  {
+    "id": "M6",
+    "file": "bookstore/pricing.py",
+    "line": 16,
+    "operator": "relational",
+    "original": "if subtotal >= 15000:",
+    "mutant": "if subtotal > 15000:",
+    "outcome": "killed",
+    "killing_tests": [
+      "tests/test_pricing.py::test_shipping_boundaries[BVA-H4 R-P3]",
+      "tests/test_pricing.py::test_shipping_boundaries[BVA-H6 R-P3]",
+      "tests/test_pricing.py::test_shipping_boundaries[BVA-H8 R-P3]",
+      "tests/test_pricing.py::test_order_total[BVA-T5 R-P4]",
+      "tests/test_pricing.py::test_shipping_uses_original_subtotal"
+    ]
+  },
+  {
+    "id": "M7",
+    "file": "bookstore/pricing.py",
+    "line": 21,
+    "operator": "constant",
+    "original": "return 1500",
+    "mutant": "return 1000",
+    "outcome": "killed",
+    "killing_tests": [
+      "tests/test_pricing.py::test_shipping_decision_table[DT-H7 R-P3]",
+      "tests/test_pricing.py::test_shipping_boundaries[BVA-H5 R-P3]",
+      "tests/test_pricing.py::test_order_total[TC-P2 R-P4]"
+    ]
+  },
+  {
+    "id": "M8",
+    "file": "bookstore/pricing.py",
+    "line": 26,
+    "operator": "arithmetic",
+    "original": "// 100",
+    "mutant": "/ 100",
+    "outcome": "killed",
+    "killing_tests": [
+      "tests/test_pricing.py::test_order_total[TC-P8 R-P4]",
+      "tests/test_pricing.py::test_order_total[BVA-T2 R-P4]",
+      "tests/test_pricing.py::test_order_total[BVA-T4 R-P4]",
+      "tests/test_pricing.py::test_discount_is_rounded_down"
+    ]
+  },
+  {
+    "id": "M9",
+    "file": "bookstore/pricing.py",
+    "line": 27,
+    "operator": "arithmetic",
+    "original": "return subtotal - discount",
+    "mutant": "return subtotal + discount",
+    "outcome": "killed",
+    "killing_tests": [
+      "tests/test_orders.py::test_order_total_uses_pricing_rules",
+      "tests/test_pricing.py::test_order_total[TC-P2 R-P4]",
+      "tests/test_pricing.py::test_order_total[TC-P3 R-P4]",
+      "tests/test_pricing.py::test_order_total[TC-P4 R-P4]",
+      "tests/test_pricing.py::test_order_total[TC-P5 R-P4]",
+      "tests/test_pricing.py::test_order_total[TC-P6 R-P4]",
+      "tests/test_pricing.py::test_order_total[TC-P8 R-P4]",
+      "tests/test_pricing.py::test_order_total[BVA-T2 R-P4]",
+      "tests/test_pricing.py::test_order_total[BVA-T3 R-P4]",
+      "tests/test_pricing.py::test_order_total[BVA-T4 R-P4]",
+      "tests/test_pricing.py::test_order_total[BVA-T5 R-P4]",
+      "tests/test_pricing.py::test_discount_is_rounded_down",
+      "tests/test_pricing.py::test_shipping_uses_original_subtotal"
+    ]
+  },
+  {
+    "id": "M10",
+    "file": "bookstore/orders.py",
+    "line": 12,
+    "operator": "relational",
+    "original": "quantity <= 0",
+    "mutant": "quantity < 0",
+    "outcome": "killed",
+    "killing_tests": [
+      "tests/test_orders.py::test_invalid_order_rejected_without_side_effects[BVA-Q1 quantity 0 R-O1]"
+    ]
+  },
+  {
+    "id": "M11",
+    "file": "bookstore/orders.py",
+    "line": 14,
+    "operator": "relational",
+    "original": "if quantity > self.stock[sku]:",
+    "mutant": "if quantity >= self.stock[sku]:",
+    "outcome": "killed",
+    "killing_tests": [
+      "tests/test_orders.py::test_valid_order_boundaries[BVA-Q3 R-O1]"
+    ]
+  },
+  {
+    "id": "M12",
+    "file": "bookstore/orders.py",
+    "line": 17,
+    "operator": "arithmetic",
+    "original": "self.stock[sku] -= quantity",
+    "mutant": "self.stock[sku] += quantity",
+    "outcome": "killed",
+    "killing_tests": [
+      "tests/test_orders.py::test_valid_order_is_stored",
+      "tests/test_orders.py::test_valid_order_boundaries[BVA-Q2 R-O1]",
+      "tests/test_orders.py::test_valid_order_boundaries[BVA-Q3 R-O1]",
+      "tests/test_orders.py::test_valid_order_boundaries[BVA-U2 R-O1]",
+      "tests/test_orders.py::test_ship_placed_order",
+      "tests/test_orders.py::test_cancel_placed_order",
+      "tests/test_orders.py::test_cancel_restores_only_its_own_quantity",
+      "tests/test_starter.py::test_order_reduces_stock"
+    ]
+  },
+  {
+    "id": "M13",
+    "file": "bookstore/orders.py",
+    "line": 30,
+    "operator": "relational",
+    "original": "if order['status'] != 'PLACED':",
+    "mutant": "if order['status'] == 'CANCELLED':",
+    "outcome": "killed",
+    "killing_tests": [
+      "tests/test_orders.py::test_invalid_transition_rejected_without_side_effects[ST-4 SHIPPED cancel R-O4]"
+    ]
+  },
+  {
+    "id": "M14",
+    "file": "bookstore/orders.py",
+    "line": 32,
+    "operator": "arithmetic",
+    "original": "self.stock[order['sku']] += order['quantity']",
+    "mutant": "self.stock[order['sku']] -= order['quantity']",
+    "outcome": "killed",
+    "killing_tests": [
+      "tests/test_orders.py::test_cancel_placed_order",
+      "tests/test_orders.py::test_cancel_restores_only_its_own_quantity"
+    ]
+  },
+  {
+    "id": "M15",
+    "file": "bookstore/orders.py",
+    "line": 31,
+    "operator": "constant",
+    "original": "raise ValueError('invalid transition')",
+    "mutant": "raise ValueError('bad transition')",
+    "outcome": "survived",
+    "killing_tests": []
+  }
+]
