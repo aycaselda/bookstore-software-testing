@@ -1,0 +1,797 @@
+===== before / file order / run 1 / seed None =====
+============================= test session starts =============================
+platform win32 -- Python 3.13.0, pytest-8.4.2, pluggy-1.7.0 -- python
+rootdir: <repository root>
+plugins: cov-7.1.0
+collecting ... collected 3 items
+
+flaky_demo/demo_order_dependent_before.py::test_cancel_restores_stock PASSED [ 33%]
+flaky_demo/demo_order_dependent_before.py::test_ship_keeps_stock_reduced PASSED [ 66%]
+flaky_demo/demo_order_dependent_before.py::test_order_exactly_remaining_stock PASSED [100%]
+
+============================== 3 passed in 0.07s ==============================
+
+===== before / file order / run 2 / seed None =====
+============================= test session starts =============================
+platform win32 -- Python 3.13.0, pytest-8.4.2, pluggy-1.7.0 -- python
+rootdir: <repository root>
+plugins: cov-7.1.0
+collecting ... collected 3 items
+
+flaky_demo/demo_order_dependent_before.py::test_cancel_restores_stock PASSED [ 33%]
+flaky_demo/demo_order_dependent_before.py::test_ship_keeps_stock_reduced PASSED [ 66%]
+flaky_demo/demo_order_dependent_before.py::test_order_exactly_remaining_stock PASSED [100%]
+
+============================== 3 passed in 0.07s ==============================
+
+===== before / file order / run 3 / seed None =====
+============================= test session starts =============================
+platform win32 -- Python 3.13.0, pytest-8.4.2, pluggy-1.7.0 -- python
+rootdir: <repository root>
+plugins: cov-7.1.0
+collecting ... collected 3 items
+
+flaky_demo/demo_order_dependent_before.py::test_cancel_restores_stock PASSED [ 33%]
+flaky_demo/demo_order_dependent_before.py::test_ship_keeps_stock_reduced PASSED [ 66%]
+flaky_demo/demo_order_dependent_before.py::test_order_exactly_remaining_stock PASSED [100%]
+
+============================== 3 passed in 0.08s ==============================
+
+===== before / file order / run 4 / seed None =====
+============================= test session starts =============================
+platform win32 -- Python 3.13.0, pytest-8.4.2, pluggy-1.7.0 -- python
+rootdir: <repository root>
+plugins: cov-7.1.0
+collecting ... collected 3 items
+
+flaky_demo/demo_order_dependent_before.py::test_cancel_restores_stock PASSED [ 33%]
+flaky_demo/demo_order_dependent_before.py::test_ship_keeps_stock_reduced PASSED [ 66%]
+flaky_demo/demo_order_dependent_before.py::test_order_exactly_remaining_stock PASSED [100%]
+
+============================== 3 passed in 0.08s ==============================
+
+===== before / file order / run 5 / seed None =====
+============================= test session starts =============================
+platform win32 -- Python 3.13.0, pytest-8.4.2, pluggy-1.7.0 -- python
+rootdir: <repository root>
+plugins: cov-7.1.0
+collecting ... collected 3 items
+
+flaky_demo/demo_order_dependent_before.py::test_cancel_restores_stock PASSED [ 33%]
+flaky_demo/demo_order_dependent_before.py::test_ship_keeps_stock_reduced PASSED [ 66%]
+flaky_demo/demo_order_dependent_before.py::test_order_exactly_remaining_stock PASSED [100%]
+
+============================== 3 passed in 0.07s ==============================
+
+===== before / file order / run 6 / seed None =====
+============================= test session starts =============================
+platform win32 -- Python 3.13.0, pytest-8.4.2, pluggy-1.7.0 -- python
+rootdir: <repository root>
+plugins: cov-7.1.0
+collecting ... collected 3 items
+
+flaky_demo/demo_order_dependent_before.py::test_cancel_restores_stock PASSED [ 33%]
+flaky_demo/demo_order_dependent_before.py::test_ship_keeps_stock_reduced PASSED [ 66%]
+flaky_demo/demo_order_dependent_before.py::test_order_exactly_remaining_stock PASSED [100%]
+
+============================== 3 passed in 0.08s ==============================
+
+===== before / file order / run 7 / seed None =====
+============================= test session starts =============================
+platform win32 -- Python 3.13.0, pytest-8.4.2, pluggy-1.7.0 -- python
+rootdir: <repository root>
+plugins: cov-7.1.0
+collecting ... collected 3 items
+
+flaky_demo/demo_order_dependent_before.py::test_cancel_restores_stock PASSED [ 33%]
+flaky_demo/demo_order_dependent_before.py::test_ship_keeps_stock_reduced PASSED [ 66%]
+flaky_demo/demo_order_dependent_before.py::test_order_exactly_remaining_stock PASSED [100%]
+
+============================== 3 passed in 0.08s ==============================
+
+===== before / file order / run 8 / seed None =====
+============================= test session starts =============================
+platform win32 -- Python 3.13.0, pytest-8.4.2, pluggy-1.7.0 -- python
+rootdir: <repository root>
+plugins: cov-7.1.0
+collecting ... collected 3 items
+
+flaky_demo/demo_order_dependent_before.py::test_cancel_restores_stock PASSED [ 33%]
+flaky_demo/demo_order_dependent_before.py::test_ship_keeps_stock_reduced PASSED [ 66%]
+flaky_demo/demo_order_dependent_before.py::test_order_exactly_remaining_stock PASSED [100%]
+
+============================== 3 passed in 0.08s ==============================
+
+===== before / file order / run 9 / seed None =====
+============================= test session starts =============================
+platform win32 -- Python 3.13.0, pytest-8.4.2, pluggy-1.7.0 -- python
+rootdir: <repository root>
+plugins: cov-7.1.0
+collecting ... collected 3 items
+
+flaky_demo/demo_order_dependent_before.py::test_cancel_restores_stock PASSED [ 33%]
+flaky_demo/demo_order_dependent_before.py::test_ship_keeps_stock_reduced PASSED [ 66%]
+flaky_demo/demo_order_dependent_before.py::test_order_exactly_remaining_stock PASSED [100%]
+
+============================== 3 passed in 0.09s ==============================
+
+===== before / file order / run 10 / seed None =====
+============================= test session starts =============================
+platform win32 -- Python 3.13.0, pytest-8.4.2, pluggy-1.7.0 -- python
+rootdir: <repository root>
+plugins: cov-7.1.0
+collecting ... collected 3 items
+
+flaky_demo/demo_order_dependent_before.py::test_cancel_restores_stock PASSED [ 33%]
+flaky_demo/demo_order_dependent_before.py::test_ship_keeps_stock_reduced PASSED [ 66%]
+flaky_demo/demo_order_dependent_before.py::test_order_exactly_remaining_stock PASSED [100%]
+
+============================== 3 passed in 0.08s ==============================
+
+===== before / shuffled / run 1 / seed 1 =====
+============================= test session starts =============================
+platform win32 -- Python 3.13.0, pytest-8.4.2, pluggy-1.7.0 -- python
+rootdir: <repository root>
+plugins: cov-7.1.0
+collecting ... collected 3 items
+
+flaky_demo/demo_order_dependent_before.py::test_ship_keeps_stock_reduced PASSED [ 33%]
+flaky_demo/demo_order_dependent_before.py::test_order_exactly_remaining_stock PASSED [ 66%]
+flaky_demo/demo_order_dependent_before.py::test_cancel_restores_stock FAILED [100%]
+
+================================== FAILURES ===================================
+_________________________ test_cancel_restores_stock __________________________
+
+    def test_cancel_restores_stock():
+        """R-O4: cancellation restores the reserved stock (expects stock 5)."""
+>       STORE.place('C1', 'A', 2, 100)
+
+flaky_demo\demo_order_dependent_before.py:18: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <bookstore.orders.Bookstore object at 0x000001E90CB19E80>
+order_id = 'C1', sku = 'A', quantity = 2, unit_price = 100, premium = False
+coupon = False, express = False
+
+    def place(self, order_id, sku, quantity, unit_price, premium=False,
+              coupon=False, express=False):
+        if order_id in self.orders:
+            raise ValueError('duplicate order')
+        if sku not in self.stock or quantity <= 0 or unit_price <= 0:
+            raise ValueError('invalid order')
+        if quantity > self.stock[sku]:
+>           raise ValueError('insufficient stock')
+E           ValueError: insufficient stock
+
+bookstore\orders.py:15: ValueError
+=========================== short test summary info ===========================
+FAILED flaky_demo/demo_order_dependent_before.py::test_cancel_restores_stock
+========================= 1 failed, 2 passed in 0.24s =========================
+
+===== before / shuffled / run 2 / seed 2 =====
+============================= test session starts =============================
+platform win32 -- Python 3.13.0, pytest-8.4.2, pluggy-1.7.0 -- python
+rootdir: <repository root>
+plugins: cov-7.1.0
+collecting ... collected 3 items
+
+flaky_demo/demo_order_dependent_before.py::test_ship_keeps_stock_reduced PASSED [ 33%]
+flaky_demo/demo_order_dependent_before.py::test_order_exactly_remaining_stock PASSED [ 66%]
+flaky_demo/demo_order_dependent_before.py::test_cancel_restores_stock FAILED [100%]
+
+================================== FAILURES ===================================
+_________________________ test_cancel_restores_stock __________________________
+
+    def test_cancel_restores_stock():
+        """R-O4: cancellation restores the reserved stock (expects stock 5)."""
+>       STORE.place('C1', 'A', 2, 100)
+
+flaky_demo\demo_order_dependent_before.py:18: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <bookstore.orders.Bookstore object at 0x0000023BE54CDE80>
+order_id = 'C1', sku = 'A', quantity = 2, unit_price = 100, premium = False
+coupon = False, express = False
+
+    def place(self, order_id, sku, quantity, unit_price, premium=False,
+              coupon=False, express=False):
+        if order_id in self.orders:
+            raise ValueError('duplicate order')
+        if sku not in self.stock or quantity <= 0 or unit_price <= 0:
+            raise ValueError('invalid order')
+        if quantity > self.stock[sku]:
+>           raise ValueError('insufficient stock')
+E           ValueError: insufficient stock
+
+bookstore\orders.py:15: ValueError
+=========================== short test summary info ===========================
+FAILED flaky_demo/demo_order_dependent_before.py::test_cancel_restores_stock
+========================= 1 failed, 2 passed in 0.22s =========================
+
+===== before / shuffled / run 3 / seed 3 =====
+============================= test session starts =============================
+platform win32 -- Python 3.13.0, pytest-8.4.2, pluggy-1.7.0 -- python
+rootdir: <repository root>
+plugins: cov-7.1.0
+collecting ... collected 3 items
+
+flaky_demo/demo_order_dependent_before.py::test_ship_keeps_stock_reduced PASSED [ 33%]
+flaky_demo/demo_order_dependent_before.py::test_order_exactly_remaining_stock PASSED [ 66%]
+flaky_demo/demo_order_dependent_before.py::test_cancel_restores_stock FAILED [100%]
+
+================================== FAILURES ===================================
+_________________________ test_cancel_restores_stock __________________________
+
+    def test_cancel_restores_stock():
+        """R-O4: cancellation restores the reserved stock (expects stock 5)."""
+>       STORE.place('C1', 'A', 2, 100)
+
+flaky_demo\demo_order_dependent_before.py:18: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <bookstore.orders.Bookstore object at 0x000002218E3D9E80>
+order_id = 'C1', sku = 'A', quantity = 2, unit_price = 100, premium = False
+coupon = False, express = False
+
+    def place(self, order_id, sku, quantity, unit_price, premium=False,
+              coupon=False, express=False):
+        if order_id in self.orders:
+            raise ValueError('duplicate order')
+        if sku not in self.stock or quantity <= 0 or unit_price <= 0:
+            raise ValueError('invalid order')
+        if quantity > self.stock[sku]:
+>           raise ValueError('insufficient stock')
+E           ValueError: insufficient stock
+
+bookstore\orders.py:15: ValueError
+=========================== short test summary info ===========================
+FAILED flaky_demo/demo_order_dependent_before.py::test_cancel_restores_stock
+========================= 1 failed, 2 passed in 0.23s =========================
+
+===== before / shuffled / run 4 / seed 4 =====
+============================= test session starts =============================
+platform win32 -- Python 3.13.0, pytest-8.4.2, pluggy-1.7.0 -- python
+rootdir: <repository root>
+plugins: cov-7.1.0
+collecting ... collected 3 items
+
+flaky_demo/demo_order_dependent_before.py::test_order_exactly_remaining_stock FAILED [ 33%]
+flaky_demo/demo_order_dependent_before.py::test_ship_keeps_stock_reduced FAILED [ 66%]
+flaky_demo/demo_order_dependent_before.py::test_cancel_restores_stock FAILED [100%]
+
+================================== FAILURES ===================================
+_____________________ test_order_exactly_remaining_stock ______________________
+
+    def test_order_exactly_remaining_stock():
+        """R-O1: ordering exactly the available stock is permitted (expects 4 left)."""
+        STORE.place('R1', 'A', 4, 100)
+>       assert STORE.stock['A'] == 0
+E       assert 1 == 0
+
+flaky_demo\demo_order_dependent_before.py:34: AssertionError
+________________________ test_ship_keeps_stock_reduced ________________________
+
+    def test_ship_keeps_stock_reduced():
+        """R-O3: shipping does not change stock (expects 5 - 1 = 4)."""
+        STORE.place('S1', 'A', 1, 100)
+        STORE.ship('S1')
+        assert STORE.orders['S1']['status'] == 'SHIPPED'
+>       assert STORE.stock['A'] == 4
+E       assert 0 == 4
+
+flaky_demo\demo_order_dependent_before.py:28: AssertionError
+_________________________ test_cancel_restores_stock __________________________
+
+    def test_cancel_restores_stock():
+        """R-O4: cancellation restores the reserved stock (expects stock 5)."""
+>       STORE.place('C1', 'A', 2, 100)
+
+flaky_demo\demo_order_dependent_before.py:18: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <bookstore.orders.Bookstore object at 0x00000200F44B9E80>
+order_id = 'C1', sku = 'A', quantity = 2, unit_price = 100, premium = False
+coupon = False, express = False
+
+    def place(self, order_id, sku, quantity, unit_price, premium=False,
+              coupon=False, express=False):
+        if order_id in self.orders:
+            raise ValueError('duplicate order')
+        if sku not in self.stock or quantity <= 0 or unit_price <= 0:
+            raise ValueError('invalid order')
+        if quantity > self.stock[sku]:
+>           raise ValueError('insufficient stock')
+E           ValueError: insufficient stock
+
+bookstore\orders.py:15: ValueError
+=========================== short test summary info ===========================
+FAILED flaky_demo/demo_order_dependent_before.py::test_order_exactly_remaining_stock
+FAILED flaky_demo/demo_order_dependent_before.py::test_ship_keeps_stock_reduced
+FAILED flaky_demo/demo_order_dependent_before.py::test_cancel_restores_stock
+============================== 3 failed in 0.23s ==============================
+
+===== before / shuffled / run 5 / seed 5 =====
+============================= test session starts =============================
+platform win32 -- Python 3.13.0, pytest-8.4.2, pluggy-1.7.0 -- python
+rootdir: <repository root>
+plugins: cov-7.1.0
+collecting ... collected 3 items
+
+flaky_demo/demo_order_dependent_before.py::test_cancel_restores_stock PASSED [ 33%]
+flaky_demo/demo_order_dependent_before.py::test_ship_keeps_stock_reduced PASSED [ 66%]
+flaky_demo/demo_order_dependent_before.py::test_order_exactly_remaining_stock PASSED [100%]
+
+============================== 3 passed in 0.10s ==============================
+
+===== before / shuffled / run 6 / seed 6 =====
+============================= test session starts =============================
+platform win32 -- Python 3.13.0, pytest-8.4.2, pluggy-1.7.0 -- python
+rootdir: <repository root>
+plugins: cov-7.1.0
+collecting ... collected 3 items
+
+flaky_demo/demo_order_dependent_before.py::test_ship_keeps_stock_reduced PASSED [ 33%]
+flaky_demo/demo_order_dependent_before.py::test_cancel_restores_stock FAILED [ 66%]
+flaky_demo/demo_order_dependent_before.py::test_order_exactly_remaining_stock PASSED [100%]
+
+================================== FAILURES ===================================
+_________________________ test_cancel_restores_stock __________________________
+
+    def test_cancel_restores_stock():
+        """R-O4: cancellation restores the reserved stock (expects stock 5)."""
+        STORE.place('C1', 'A', 2, 100)
+        STORE.cancel('C1')
+>       assert STORE.stock['A'] == 5
+E       assert 4 == 5
+
+flaky_demo\demo_order_dependent_before.py:20: AssertionError
+=========================== short test summary info ===========================
+FAILED flaky_demo/demo_order_dependent_before.py::test_cancel_restores_stock
+========================= 1 failed, 2 passed in 0.26s =========================
+
+===== before / shuffled / run 7 / seed 7 =====
+============================= test session starts =============================
+platform win32 -- Python 3.13.0, pytest-8.4.2, pluggy-1.7.0 -- python
+rootdir: <repository root>
+plugins: cov-7.1.0
+collecting ... collected 3 items
+
+flaky_demo/demo_order_dependent_before.py::test_order_exactly_remaining_stock FAILED [ 33%]
+flaky_demo/demo_order_dependent_before.py::test_cancel_restores_stock FAILED [ 66%]
+flaky_demo/demo_order_dependent_before.py::test_ship_keeps_stock_reduced FAILED [100%]
+
+================================== FAILURES ===================================
+_____________________ test_order_exactly_remaining_stock ______________________
+
+    def test_order_exactly_remaining_stock():
+        """R-O1: ordering exactly the available stock is permitted (expects 4 left)."""
+        STORE.place('R1', 'A', 4, 100)
+>       assert STORE.stock['A'] == 0
+E       assert 1 == 0
+
+flaky_demo\demo_order_dependent_before.py:34: AssertionError
+_________________________ test_cancel_restores_stock __________________________
+
+    def test_cancel_restores_stock():
+        """R-O4: cancellation restores the reserved stock (expects stock 5)."""
+>       STORE.place('C1', 'A', 2, 100)
+
+flaky_demo\demo_order_dependent_before.py:18: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <bookstore.orders.Bookstore object at 0x0000022295699E80>
+order_id = 'C1', sku = 'A', quantity = 2, unit_price = 100, premium = False
+coupon = False, express = False
+
+    def place(self, order_id, sku, quantity, unit_price, premium=False,
+              coupon=False, express=False):
+        if order_id in self.orders:
+            raise ValueError('duplicate order')
+        if sku not in self.stock or quantity <= 0 or unit_price <= 0:
+            raise ValueError('invalid order')
+        if quantity > self.stock[sku]:
+>           raise ValueError('insufficient stock')
+E           ValueError: insufficient stock
+
+bookstore\orders.py:15: ValueError
+________________________ test_ship_keeps_stock_reduced ________________________
+
+    def test_ship_keeps_stock_reduced():
+        """R-O3: shipping does not change stock (expects 5 - 1 = 4)."""
+        STORE.place('S1', 'A', 1, 100)
+        STORE.ship('S1')
+        assert STORE.orders['S1']['status'] == 'SHIPPED'
+>       assert STORE.stock['A'] == 4
+E       assert 0 == 4
+
+flaky_demo\demo_order_dependent_before.py:28: AssertionError
+=========================== short test summary info ===========================
+FAILED flaky_demo/demo_order_dependent_before.py::test_order_exactly_remaining_stock
+FAILED flaky_demo/demo_order_dependent_before.py::test_cancel_restores_stock
+FAILED flaky_demo/demo_order_dependent_before.py::test_ship_keeps_stock_reduced
+============================== 3 failed in 0.23s ==============================
+
+===== before / shuffled / run 8 / seed 8 =====
+============================= test session starts =============================
+platform win32 -- Python 3.13.0, pytest-8.4.2, pluggy-1.7.0 -- python
+rootdir: <repository root>
+plugins: cov-7.1.0
+collecting ... collected 3 items
+
+flaky_demo/demo_order_dependent_before.py::test_order_exactly_remaining_stock FAILED [ 33%]
+flaky_demo/demo_order_dependent_before.py::test_ship_keeps_stock_reduced FAILED [ 66%]
+flaky_demo/demo_order_dependent_before.py::test_cancel_restores_stock FAILED [100%]
+
+================================== FAILURES ===================================
+_____________________ test_order_exactly_remaining_stock ______________________
+
+    def test_order_exactly_remaining_stock():
+        """R-O1: ordering exactly the available stock is permitted (expects 4 left)."""
+        STORE.place('R1', 'A', 4, 100)
+>       assert STORE.stock['A'] == 0
+E       assert 1 == 0
+
+flaky_demo\demo_order_dependent_before.py:34: AssertionError
+________________________ test_ship_keeps_stock_reduced ________________________
+
+    def test_ship_keeps_stock_reduced():
+        """R-O3: shipping does not change stock (expects 5 - 1 = 4)."""
+        STORE.place('S1', 'A', 1, 100)
+        STORE.ship('S1')
+        assert STORE.orders['S1']['status'] == 'SHIPPED'
+>       assert STORE.stock['A'] == 4
+E       assert 0 == 4
+
+flaky_demo\demo_order_dependent_before.py:28: AssertionError
+_________________________ test_cancel_restores_stock __________________________
+
+    def test_cancel_restores_stock():
+        """R-O4: cancellation restores the reserved stock (expects stock 5)."""
+>       STORE.place('C1', 'A', 2, 100)
+
+flaky_demo\demo_order_dependent_before.py:18: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <bookstore.orders.Bookstore object at 0x0000023D2A459E80>
+order_id = 'C1', sku = 'A', quantity = 2, unit_price = 100, premium = False
+coupon = False, express = False
+
+    def place(self, order_id, sku, quantity, unit_price, premium=False,
+              coupon=False, express=False):
+        if order_id in self.orders:
+            raise ValueError('duplicate order')
+        if sku not in self.stock or quantity <= 0 or unit_price <= 0:
+            raise ValueError('invalid order')
+        if quantity > self.stock[sku]:
+>           raise ValueError('insufficient stock')
+E           ValueError: insufficient stock
+
+bookstore\orders.py:15: ValueError
+=========================== short test summary info ===========================
+FAILED flaky_demo/demo_order_dependent_before.py::test_order_exactly_remaining_stock
+FAILED flaky_demo/demo_order_dependent_before.py::test_ship_keeps_stock_reduced
+FAILED flaky_demo/demo_order_dependent_before.py::test_cancel_restores_stock
+============================== 3 failed in 0.23s ==============================
+
+===== before / shuffled / run 9 / seed 9 =====
+============================= test session starts =============================
+platform win32 -- Python 3.13.0, pytest-8.4.2, pluggy-1.7.0 -- python
+rootdir: <repository root>
+plugins: cov-7.1.0
+collecting ... collected 3 items
+
+flaky_demo/demo_order_dependent_before.py::test_cancel_restores_stock PASSED [ 33%]
+flaky_demo/demo_order_dependent_before.py::test_order_exactly_remaining_stock FAILED [ 66%]
+flaky_demo/demo_order_dependent_before.py::test_ship_keeps_stock_reduced FAILED [100%]
+
+================================== FAILURES ===================================
+_____________________ test_order_exactly_remaining_stock ______________________
+
+    def test_order_exactly_remaining_stock():
+        """R-O1: ordering exactly the available stock is permitted (expects 4 left)."""
+        STORE.place('R1', 'A', 4, 100)
+>       assert STORE.stock['A'] == 0
+E       assert 1 == 0
+
+flaky_demo\demo_order_dependent_before.py:34: AssertionError
+________________________ test_ship_keeps_stock_reduced ________________________
+
+    def test_ship_keeps_stock_reduced():
+        """R-O3: shipping does not change stock (expects 5 - 1 = 4)."""
+        STORE.place('S1', 'A', 1, 100)
+        STORE.ship('S1')
+        assert STORE.orders['S1']['status'] == 'SHIPPED'
+>       assert STORE.stock['A'] == 4
+E       assert 0 == 4
+
+flaky_demo\demo_order_dependent_before.py:28: AssertionError
+=========================== short test summary info ===========================
+FAILED flaky_demo/demo_order_dependent_before.py::test_order_exactly_remaining_stock
+FAILED flaky_demo/demo_order_dependent_before.py::test_ship_keeps_stock_reduced
+========================= 2 failed, 1 passed in 0.24s =========================
+
+===== before / shuffled / run 10 / seed 10 =====
+============================= test session starts =============================
+platform win32 -- Python 3.13.0, pytest-8.4.2, pluggy-1.7.0 -- python
+rootdir: <repository root>
+plugins: cov-7.1.0
+collecting ... collected 3 items
+
+flaky_demo/demo_order_dependent_before.py::test_ship_keeps_stock_reduced PASSED [ 33%]
+flaky_demo/demo_order_dependent_before.py::test_cancel_restores_stock FAILED [ 66%]
+flaky_demo/demo_order_dependent_before.py::test_order_exactly_remaining_stock PASSED [100%]
+
+================================== FAILURES ===================================
+_________________________ test_cancel_restores_stock __________________________
+
+    def test_cancel_restores_stock():
+        """R-O4: cancellation restores the reserved stock (expects stock 5)."""
+        STORE.place('C1', 'A', 2, 100)
+        STORE.cancel('C1')
+>       assert STORE.stock['A'] == 5
+E       assert 4 == 5
+
+flaky_demo\demo_order_dependent_before.py:20: AssertionError
+=========================== short test summary info ===========================
+FAILED flaky_demo/demo_order_dependent_before.py::test_cancel_restores_stock
+========================= 1 failed, 2 passed in 0.22s =========================
+
+===== after / file order / run 1 / seed None =====
+============================= test session starts =============================
+platform win32 -- Python 3.13.0, pytest-8.4.2, pluggy-1.7.0 -- python
+rootdir: <repository root>
+plugins: cov-7.1.0
+collecting ... collected 3 items
+
+flaky_demo/demo_order_dependent_after.py::test_cancel_restores_stock PASSED [ 33%]
+flaky_demo/demo_order_dependent_after.py::test_ship_keeps_stock_reduced PASSED [ 66%]
+flaky_demo/demo_order_dependent_after.py::test_order_exactly_remaining_stock PASSED [100%]
+
+============================== 3 passed in 0.09s ==============================
+
+===== after / file order / run 2 / seed None =====
+============================= test session starts =============================
+platform win32 -- Python 3.13.0, pytest-8.4.2, pluggy-1.7.0 -- python
+rootdir: <repository root>
+plugins: cov-7.1.0
+collecting ... collected 3 items
+
+flaky_demo/demo_order_dependent_after.py::test_cancel_restores_stock PASSED [ 33%]
+flaky_demo/demo_order_dependent_after.py::test_ship_keeps_stock_reduced PASSED [ 66%]
+flaky_demo/demo_order_dependent_after.py::test_order_exactly_remaining_stock PASSED [100%]
+
+============================== 3 passed in 0.08s ==============================
+
+===== after / file order / run 3 / seed None =====
+============================= test session starts =============================
+platform win32 -- Python 3.13.0, pytest-8.4.2, pluggy-1.7.0 -- python
+rootdir: <repository root>
+plugins: cov-7.1.0
+collecting ... collected 3 items
+
+flaky_demo/demo_order_dependent_after.py::test_cancel_restores_stock PASSED [ 33%]
+flaky_demo/demo_order_dependent_after.py::test_ship_keeps_stock_reduced PASSED [ 66%]
+flaky_demo/demo_order_dependent_after.py::test_order_exactly_remaining_stock PASSED [100%]
+
+============================== 3 passed in 0.09s ==============================
+
+===== after / file order / run 4 / seed None =====
+============================= test session starts =============================
+platform win32 -- Python 3.13.0, pytest-8.4.2, pluggy-1.7.0 -- python
+rootdir: <repository root>
+plugins: cov-7.1.0
+collecting ... collected 3 items
+
+flaky_demo/demo_order_dependent_after.py::test_cancel_restores_stock PASSED [ 33%]
+flaky_demo/demo_order_dependent_after.py::test_ship_keeps_stock_reduced PASSED [ 66%]
+flaky_demo/demo_order_dependent_after.py::test_order_exactly_remaining_stock PASSED [100%]
+
+============================== 3 passed in 0.09s ==============================
+
+===== after / file order / run 5 / seed None =====
+============================= test session starts =============================
+platform win32 -- Python 3.13.0, pytest-8.4.2, pluggy-1.7.0 -- python
+rootdir: <repository root>
+plugins: cov-7.1.0
+collecting ... collected 3 items
+
+flaky_demo/demo_order_dependent_after.py::test_cancel_restores_stock PASSED [ 33%]
+flaky_demo/demo_order_dependent_after.py::test_ship_keeps_stock_reduced PASSED [ 66%]
+flaky_demo/demo_order_dependent_after.py::test_order_exactly_remaining_stock PASSED [100%]
+
+============================== 3 passed in 0.10s ==============================
+
+===== after / file order / run 6 / seed None =====
+============================= test session starts =============================
+platform win32 -- Python 3.13.0, pytest-8.4.2, pluggy-1.7.0 -- python
+rootdir: <repository root>
+plugins: cov-7.1.0
+collecting ... collected 3 items
+
+flaky_demo/demo_order_dependent_after.py::test_cancel_restores_stock PASSED [ 33%]
+flaky_demo/demo_order_dependent_after.py::test_ship_keeps_stock_reduced PASSED [ 66%]
+flaky_demo/demo_order_dependent_after.py::test_order_exactly_remaining_stock PASSED [100%]
+
+============================== 3 passed in 0.09s ==============================
+
+===== after / file order / run 7 / seed None =====
+============================= test session starts =============================
+platform win32 -- Python 3.13.0, pytest-8.4.2, pluggy-1.7.0 -- python
+rootdir: <repository root>
+plugins: cov-7.1.0
+collecting ... collected 3 items
+
+flaky_demo/demo_order_dependent_after.py::test_cancel_restores_stock PASSED [ 33%]
+flaky_demo/demo_order_dependent_after.py::test_ship_keeps_stock_reduced PASSED [ 66%]
+flaky_demo/demo_order_dependent_after.py::test_order_exactly_remaining_stock PASSED [100%]
+
+============================== 3 passed in 0.09s ==============================
+
+===== after / file order / run 8 / seed None =====
+============================= test session starts =============================
+platform win32 -- Python 3.13.0, pytest-8.4.2, pluggy-1.7.0 -- python
+rootdir: <repository root>
+plugins: cov-7.1.0
+collecting ... collected 3 items
+
+flaky_demo/demo_order_dependent_after.py::test_cancel_restores_stock PASSED [ 33%]
+flaky_demo/demo_order_dependent_after.py::test_ship_keeps_stock_reduced PASSED [ 66%]
+flaky_demo/demo_order_dependent_after.py::test_order_exactly_remaining_stock PASSED [100%]
+
+============================== 3 passed in 0.09s ==============================
+
+===== after / file order / run 9 / seed None =====
+============================= test session starts =============================
+platform win32 -- Python 3.13.0, pytest-8.4.2, pluggy-1.7.0 -- python
+rootdir: <repository root>
+plugins: cov-7.1.0
+collecting ... collected 3 items
+
+flaky_demo/demo_order_dependent_after.py::test_cancel_restores_stock PASSED [ 33%]
+flaky_demo/demo_order_dependent_after.py::test_ship_keeps_stock_reduced PASSED [ 66%]
+flaky_demo/demo_order_dependent_after.py::test_order_exactly_remaining_stock PASSED [100%]
+
+============================== 3 passed in 0.09s ==============================
+
+===== after / file order / run 10 / seed None =====
+============================= test session starts =============================
+platform win32 -- Python 3.13.0, pytest-8.4.2, pluggy-1.7.0 -- python
+rootdir: <repository root>
+plugins: cov-7.1.0
+collecting ... collected 3 items
+
+flaky_demo/demo_order_dependent_after.py::test_cancel_restores_stock PASSED [ 33%]
+flaky_demo/demo_order_dependent_after.py::test_ship_keeps_stock_reduced PASSED [ 66%]
+flaky_demo/demo_order_dependent_after.py::test_order_exactly_remaining_stock PASSED [100%]
+
+============================== 3 passed in 0.09s ==============================
+
+===== after / shuffled / run 1 / seed 1 =====
+============================= test session starts =============================
+platform win32 -- Python 3.13.0, pytest-8.4.2, pluggy-1.7.0 -- python
+rootdir: <repository root>
+plugins: cov-7.1.0
+collecting ... collected 3 items
+
+flaky_demo/demo_order_dependent_after.py::test_ship_keeps_stock_reduced PASSED [ 33%]
+flaky_demo/demo_order_dependent_after.py::test_order_exactly_remaining_stock PASSED [ 66%]
+flaky_demo/demo_order_dependent_after.py::test_cancel_restores_stock PASSED [100%]
+
+============================== 3 passed in 0.12s ==============================
+
+===== after / shuffled / run 2 / seed 2 =====
+============================= test session starts =============================
+platform win32 -- Python 3.13.0, pytest-8.4.2, pluggy-1.7.0 -- python
+rootdir: <repository root>
+plugins: cov-7.1.0
+collecting ... collected 3 items
+
+flaky_demo/demo_order_dependent_after.py::test_ship_keeps_stock_reduced PASSED [ 33%]
+flaky_demo/demo_order_dependent_after.py::test_order_exactly_remaining_stock PASSED [ 66%]
+flaky_demo/demo_order_dependent_after.py::test_cancel_restores_stock PASSED [100%]
+
+============================== 3 passed in 0.09s ==============================
+
+===== after / shuffled / run 3 / seed 3 =====
+============================= test session starts =============================
+platform win32 -- Python 3.13.0, pytest-8.4.2, pluggy-1.7.0 -- python
+rootdir: <repository root>
+plugins: cov-7.1.0
+collecting ... collected 3 items
+
+flaky_demo/demo_order_dependent_after.py::test_ship_keeps_stock_reduced PASSED [ 33%]
+flaky_demo/demo_order_dependent_after.py::test_order_exactly_remaining_stock PASSED [ 66%]
+flaky_demo/demo_order_dependent_after.py::test_cancel_restores_stock PASSED [100%]
+
+============================== 3 passed in 0.10s ==============================
+
+===== after / shuffled / run 4 / seed 4 =====
+============================= test session starts =============================
+platform win32 -- Python 3.13.0, pytest-8.4.2, pluggy-1.7.0 -- python
+rootdir: <repository root>
+plugins: cov-7.1.0
+collecting ... collected 3 items
+
+flaky_demo/demo_order_dependent_after.py::test_order_exactly_remaining_stock PASSED [ 33%]
+flaky_demo/demo_order_dependent_after.py::test_ship_keeps_stock_reduced PASSED [ 66%]
+flaky_demo/demo_order_dependent_after.py::test_cancel_restores_stock PASSED [100%]
+
+============================== 3 passed in 0.10s ==============================
+
+===== after / shuffled / run 5 / seed 5 =====
+============================= test session starts =============================
+platform win32 -- Python 3.13.0, pytest-8.4.2, pluggy-1.7.0 -- python
+rootdir: <repository root>
+plugins: cov-7.1.0
+collecting ... collected 3 items
+
+flaky_demo/demo_order_dependent_after.py::test_cancel_restores_stock PASSED [ 33%]
+flaky_demo/demo_order_dependent_after.py::test_ship_keeps_stock_reduced PASSED [ 66%]
+flaky_demo/demo_order_dependent_after.py::test_order_exactly_remaining_stock PASSED [100%]
+
+============================== 3 passed in 0.10s ==============================
+
+===== after / shuffled / run 6 / seed 6 =====
+============================= test session starts =============================
+platform win32 -- Python 3.13.0, pytest-8.4.2, pluggy-1.7.0 -- python
+rootdir: <repository root>
+plugins: cov-7.1.0
+collecting ... collected 3 items
+
+flaky_demo/demo_order_dependent_after.py::test_ship_keeps_stock_reduced PASSED [ 33%]
+flaky_demo/demo_order_dependent_after.py::test_cancel_restores_stock PASSED [ 66%]
+flaky_demo/demo_order_dependent_after.py::test_order_exactly_remaining_stock PASSED [100%]
+
+============================== 3 passed in 0.09s ==============================
+
+===== after / shuffled / run 7 / seed 7 =====
+============================= test session starts =============================
+platform win32 -- Python 3.13.0, pytest-8.4.2, pluggy-1.7.0 -- python
+rootdir: <repository root>
+plugins: cov-7.1.0
+collecting ... collected 3 items
+
+flaky_demo/demo_order_dependent_after.py::test_order_exactly_remaining_stock PASSED [ 33%]
+flaky_demo/demo_order_dependent_after.py::test_cancel_restores_stock PASSED [ 66%]
+flaky_demo/demo_order_dependent_after.py::test_ship_keeps_stock_reduced PASSED [100%]
+
+============================== 3 passed in 0.11s ==============================
+
+===== after / shuffled / run 8 / seed 8 =====
+============================= test session starts =============================
+platform win32 -- Python 3.13.0, pytest-8.4.2, pluggy-1.7.0 -- python
+rootdir: <repository root>
+plugins: cov-7.1.0
+collecting ... collected 3 items
+
+flaky_demo/demo_order_dependent_after.py::test_order_exactly_remaining_stock PASSED [ 33%]
+flaky_demo/demo_order_dependent_after.py::test_ship_keeps_stock_reduced PASSED [ 66%]
+flaky_demo/demo_order_dependent_after.py::test_cancel_restores_stock PASSED [100%]
+
+============================== 3 passed in 0.09s ==============================
+
+===== after / shuffled / run 9 / seed 9 =====
+============================= test session starts =============================
+platform win32 -- Python 3.13.0, pytest-8.4.2, pluggy-1.7.0 -- python
+rootdir: <repository root>
+plugins: cov-7.1.0
+collecting ... collected 3 items
+
+flaky_demo/demo_order_dependent_after.py::test_cancel_restores_stock PASSED [ 33%]
+flaky_demo/demo_order_dependent_after.py::test_order_exactly_remaining_stock PASSED [ 66%]
+flaky_demo/demo_order_dependent_after.py::test_ship_keeps_stock_reduced PASSED [100%]
+
+============================== 3 passed in 0.12s ==============================
+
+===== after / shuffled / run 10 / seed 10 =====
+============================= test session starts =============================
+platform win32 -- Python 3.13.0, pytest-8.4.2, pluggy-1.7.0 -- python
+rootdir: <repository root>
+plugins: cov-7.1.0
+collecting ... collected 3 items
+
+flaky_demo/demo_order_dependent_after.py::test_ship_keeps_stock_reduced PASSED [ 33%]
+flaky_demo/demo_order_dependent_after.py::test_cancel_restores_stock PASSED [ 66%]
+flaky_demo/demo_order_dependent_after.py::test_order_exactly_remaining_stock PASSED [100%]
+
+============================== 3 passed in 0.09s ==============================
