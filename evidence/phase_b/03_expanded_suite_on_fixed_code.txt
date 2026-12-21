@@ -1,7 +1,7 @@
 ============================= test session starts ==============================
-platform linux -- Python 3.13.18, pytest-9.1.1, pluggy-1.6.0 -- /usr/local/bin/python
-rootdir: /home/claude/bookstore-test-engineering
-plugins: anyio-4.15.1, platformdirs-4.13.5, cov-7.1.0
+platform linux -- Python 3.12.3, pytest-8.4.2, pluggy-1.7.0 -- python
+rootdir: <repository root>
+plugins: cov-7.1.0
 collecting ... collected 73 items
 
 tests/test_orders.py::test_valid_order_is_stored PASSED                  [  1%]
@@ -78,4 +78,4 @@ tests/test_pricing.py::test_shipping_uses_original_subtotal PASSED       [ 97%]
 tests/test_starter.py::test_standard_shipping PASSED                     [ 98%]
 tests/test_starter.py::test_order_reduces_stock PASSED                   [100%]
 
-============================== 73 passed in 0.06s ==============================
+============================== 73 passed in 0.07s ==============================

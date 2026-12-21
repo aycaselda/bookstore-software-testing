@@ -60,3 +60,14 @@ measured (`--cov=bookstore`).
   test calling `discount_rate(12000, True, False)` covers line 5 but cannot
   detect D1, which appears only at exactly 10,000. The mutation experiment
   measures this difference between executing code and detecting faults.
+
+## 5. Environment
+
+The Phase B outputs in `evidence/phase_b/` and the mutation logs in
+`evidence/mutation/` were regenerated on 2026-12-22 with the environment the
+brief requires (Python 3.12.3, pytest 8.4.2, pytest-cov 7.1.0, coverage
+7.18.0, installed from `requirements.txt`), each at the commit it describes:
+`6c90a5f` (expanded suite, original code), `a60899b` (after the three fixes),
+`a8c27b2` (mutation round 1) and the current `main` (round 2). The first runs
+had used Python 3.13 and pytest 9.1.1; all counts and percentages were
+identical in both environments.
