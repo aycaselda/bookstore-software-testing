@@ -9,8 +9,12 @@
 - **Procedure:** `mutation/run_mutants.py` applies one mutant, runs a suite,
   records the outcome and the failing tests, and restores the original file
   before the next mutant. No mutant is committed to the application.
-- **Reproduce:** `python mutation/run_mutants.py starter tests/test_starter.py`
-  and `python mutation/run_mutants.py expanded tests`.
+- **Reproduce:** the first argument names the output file
+  (`evidence/mutation/results_<label>.json`), so use a new label to keep the
+  recorded logs: `python mutation/run_mutants.py starter_rerun tests/test_starter.py`
+  and `python mutation/run_mutants.py round2_rerun tests` on the current code.
+  Round 1 used the suite before the M15 test was added: check out `a8c27b2`
+  first to repeat it.
 - **Raw logs:** `evidence/mutation/results_starter.json`,
   `results_expanded.json` (round 1), `results_expanded_round2.json` (round 2).
 
