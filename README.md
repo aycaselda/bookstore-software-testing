@@ -36,5 +36,6 @@ before and after the repair, in file order and with seeded shuffling:
 
     python flaky_demo/run_repeats.py 10
 
-Results are written to `evidence/phase_c/`. See `docs/phase-c/` for the CI
+Results are written to `evidence/phase_c/` and replace the recorded
+`flaky_runs.md` and `flaky_runs_full.txt`, so work on a copy to keep them. See `docs/phase-c/` for the CI
 evidence and the flaky-test investigation.

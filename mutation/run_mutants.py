@@ -5,8 +5,12 @@ suite, records the outcome and the tests that failed, and restores the
 original file before the next mutant. No mutant is ever left in place.
 
 Usage (from the repository root, with the venv active):
-    python mutation/run_mutants.py starter   tests/test_starter.py
-    python mutation/run_mutants.py expanded  tests
+    python mutation/run_mutants.py starter_rerun tests/test_starter.py
+    python mutation/run_mutants.py round2_rerun  tests
+
+The first argument names the output file evidence/mutation/results_<label>.json.
+Use a new label: "starter", "expanded" and "expanded_round2" are the recorded
+results and would be overwritten.
 """
 import json
 import os

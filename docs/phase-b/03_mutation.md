@@ -74,8 +74,8 @@ validation errors raised by `place`. M15 is now killed by the ST-4 and ST-6
 message cases. Limitation: this assertion goes beyond the functional
 requirements, which specify only the exception type.
 
-**Single-test kills.** M10, M11 and M13 are each killed by exactly one test
-(BVA-Q1, BVA-Q3 and ST-4). These are boundary and state-table cases; an
+**Single-row kills.** M10, M11 and M13 are each killed by exactly one design
+row (BVA-Q1, BVA-Q3 and ST-4; in round 2, ST-4 has two tests). These are boundary and state-table cases; an
 equivalence-partitioning-only suite with mid-range values would let them
 survive. M11 reintroduces defect D2 and M13 reintroduces D3.
 

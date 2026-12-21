@@ -110,8 +110,8 @@ identical to run 1 (`git diff 5e77b2c 17018b3` is empty). Result:
 ## 3. How CI supported regression testing
 
 * Every push ran the whole suite on a clean machine with the required
-  Python 3.12, independent of the local setup (local runs used Python 3.13
-  on Windows).
+  Python 3.12, independent of the local setup (the flaky-test demo, for
+  example, was run locally with Python 3.13 on Windows).
 * The regression in run 2 was reported within about 20 seconds of the push,
   with the names of the failing tests and their requirement IDs, which point
   directly at R-P3 and the 15,000-cent boundary.
